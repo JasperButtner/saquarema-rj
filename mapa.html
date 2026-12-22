@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa de Saquarema (RJ) — pontos e filtros</title>
+<meta name="description" content="Mapa interativo de Saquarema com filtros por praias, lagoas, patrimônio, religião, saúde, educação, esportes, transporte e bairros.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230d6d8a'/%3E%3Cpath d='M4 20c4-3 7 3 11 0s7 3 13 0' stroke='%23fdfbf7' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="assets/style.css?v=6">
+<script defer src="assets/data.js"></script>
+<script defer src="assets/site.js"></script>
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="assets/mapa.js"></script>
+</head>
+<body data-page="mapa">
+<div id="site-header"></div>
+
+<main class="map-page">
+  <div class="map-toolbar">
+    <div class="search">
+      <span aria-hidden="true">🔎</span>
+      <label class="small" for="search" style="position:absolute;left:-9999px">Buscar local</label>
+      <input id="search" type="search" placeholder="Buscar praia, lagoa, hospital…" autocomplete="off">
+    </div>
+    <div class="map-actions">
+      <button type="button" id="btn-all">Todas</button>
+      <button type="button" id="btn-none">Nenhuma</button>
+      <button type="button" id="btn-fit">Ver o município</button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filtros de camada"></div>
+  </div>
+
+  <div class="map-layout">
+    <div id="map" role="application" aria-label="Mapa de Saquarema"></div>
+    <aside class="map-side">
+      <div class="side-head">
+        <h2>Pontos do mapa</h2>
+        <p><span id="result-count">0 locais</span> · dados do OpenStreetMap</p>
+      </div>
+      <ul class="place-list" id="place-list"></ul>
+      <p class="legend-note">Os pontos são aproximados. Confirme endereços e horários com a prefeitura. Limite do município: OpenStreetMap (ODbL).</p>
+    </aside>
+  </div>
+
+  <noscript><p class="map-fallback">O mapa precisa de JavaScript para mostrar os filtros. Você pode ver os dados em <a href="dados.html">Dados</a>.</p></noscript>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>

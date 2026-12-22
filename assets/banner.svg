@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Saquarema, Rio de Janeiro">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b2b38"/>
+      <stop offset="1" stop-color="#0d6d8a"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd479"/>
+      <stop offset="1" stop-color="#e2703a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#g)"/>
+  <circle cx="1010" cy="96" r="58" fill="url(#sun)" opacity=".9"/>
+  <circle cx="1010" cy="96" r="96" fill="#ffd479" opacity=".12"/>
+  <path d="M0 232c80-22 150 18 240 0s160 16 250-2 160 18 250 0 160 14 250-2 120 6 210 2v130H0z" fill="#0a1c26" opacity=".45"/>
+  <path d="M0 262c80-20 150 16 240 0s160 14 250-2 160 16 250 0 160 12 250-2 120 6 210 2v100H0z" fill="#0a1c26" opacity=".7"/>
+  <path d="M0 196c70-16 120 12 190-2s120 12 180-2 80 10 120 2" stroke="#8fd3e0" stroke-width="3" fill="none" stroke-linecap="round" opacity=".5"/>
+  <text x="72" y="138" fill="#ffffff" font-family="Georgia, serif" font-size="76">Saquarema</text>
+  <text x="76" y="182" fill="#9ed4e0" font-family="Segoe UI, Arial, sans-serif" font-size="24" letter-spacing="6">RIO DE JANEIRO · REGIÃO DOS LAGOS</text>
+  <text x="76" y="224" fill="#cfe6ec" font-family="Segoe UI, Arial, sans-serif" font-size="19">Capital Nacional do Surf · 89.559 habitantes · 352 km² · 3 distritos</text>
+</svg>
